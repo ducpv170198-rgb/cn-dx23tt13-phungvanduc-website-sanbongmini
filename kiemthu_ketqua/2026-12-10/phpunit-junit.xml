@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="C:\laragon\www\sanbong-mini\phpunit.xml" tests="28" assertions="138" errors="0" failures="0" skipped="0" time="1.256941">
+    <testsuite name="Feature" tests="28" assertions="138" errors="0" failures="0" skipped="0" time="1.256941">
+      <testsuite name="Tests\Feature\AdminBookingConfirmTest" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminBookingConfirmTest.php" tests="1" assertions="4" errors="0" failures="0" skipped="0" time="0.242053">
+        <testcase name="test_confirming_an_already_confirmed_booking_returns_422_without_a_second_receipt" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminBookingConfirmTest.php" line="17" class="Tests\Feature\AdminBookingConfirmTest" classname="Tests.Feature.AdminBookingConfirmTest" assertions="4" time="0.242053"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\AdminCancellationTimeTest" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminCancellationTimeTest.php" tests="1" assertions="8" errors="0" failures="0" skipped="0" time="0.022799">
+        <testcase name="test_admin_cannot_cancel_at_or_after_start" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminCancellationTimeTest.php" line="16" class="Tests\Feature\AdminCancellationTimeTest" classname="Tests.Feature.AdminCancellationTimeTest" assertions="8" time="0.022799"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\AdminDashboardValidationTest" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminDashboardValidationTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.032120">
+        <testcase name="test_invalid_dates_are_rejected" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminDashboardValidationTest.php" line="8" class="Tests\Feature\AdminDashboardValidationTest" classname="Tests.Feature.AdminDashboardValidationTest" assertions="2" time="0.018181"/>
+        <testcase name="test_customer_cannot_read_admin_dashboard" file="C:\laragon\www\sanbong-mini\tests\Feature\AdminDashboardValidationTest.php" line="16" class="Tests\Feature\AdminDashboardValidationTest" classname="Tests.Feature.AdminDashboardValidationTest" assertions="1" time="0.013939"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\BookingInventoryLifecycleTest" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingInventoryLifecycleTest.php" tests="3" assertions="13" errors="0" failures="0" skipped="0" time="0.117859">
+        <testcase name="test_expired_hold_restores_tracked_stock_once_and_logs_movements" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingInventoryLifecycleTest.php" line="72" class="Tests\Feature\BookingInventoryLifecycleTest" classname="Tests.Feature.BookingInventoryLifecycleTest" assertions="5" time="0.071880"/>
+        <testcase name="test_ended_match_returns_jerseys_but_not_consumed_drinks_and_is_idempotent" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingInventoryLifecycleTest.php" line="91" class="Tests\Feature\BookingInventoryLifecycleTest" classname="Tests.Feature.BookingInventoryLifecycleTest" assertions="5" time="0.025078"/>
+        <testcase name="test_jersey_is_returned_after_unpaid_match_without_completing_booking" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingInventoryLifecycleTest.php" line="110" class="Tests\Feature\BookingInventoryLifecycleTest" classname="Tests.Feature.BookingInventoryLifecycleTest" assertions="3" time="0.020902"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\BookingRuleRegressionTest" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingRuleRegressionTest.php" tests="2" assertions="14" errors="0" failures="0" skipped="0" time="0.075414">
+        <testcase name="test_booking_rejects_bad_phone_off_grid_time_and_more_than_three_months_ahead" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingRuleRegressionTest.php" line="38" class="Tests\Feature\BookingRuleRegressionTest" classname="Tests.Feature.BookingRuleRegressionTest" assertions="10" time="0.053602"/>
+        <testcase name="test_pitch_cannot_enter_maintenance_while_a_future_booking_exists" file="C:\laragon\www\sanbong-mini\tests\Feature\BookingRuleRegressionTest.php" line="59" class="Tests\Feature\BookingRuleRegressionTest" classname="Tests.Feature.BookingRuleRegressionTest" assertions="4" time="0.021812"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\CompletedBookingQuoteTest" file="C:\laragon\www\sanbong-mini\tests\Feature\CompletedBookingQuoteTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.036395">
+        <testcase name="test_completed_booking_blocks_a_new_quote_for_the_same_time" file="C:\laragon\www\sanbong-mini\tests\Feature\CompletedBookingQuoteTest.php" line="15" class="Tests\Feature\CompletedBookingQuoteTest" classname="Tests.Feature.CompletedBookingQuoteTest" assertions="1" time="0.036395"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\ExampleTest" file="C:\laragon\www\sanbong-mini\tests\Feature\ExampleTest.php" tests="1" assertions="5" errors="0" failures="0" skipped="0" time="0.021150">
+        <testcase name="test_home_redirects_to_vue" file="C:\laragon\www\sanbong-mini\tests\Feature\ExampleTest.php" line="6" class="Tests\Feature\ExampleTest" classname="Tests.Feature.ExampleTest" assertions="5" time="0.021150"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\FriendlyMemberInvitationsTest" file="C:\laragon\www\sanbong-mini\tests\Feature\FriendlyMemberInvitationsTest.php" tests="5" assertions="33" errors="0" failures="0" skipped="0" time="0.250943">
+        <testcase name="test_owner_cannot_invite_self_even_via_api" file="C:\laragon\www\sanbong-mini\tests\Feature\FriendlyMemberInvitationsTest.php" line="45" class="Tests\Feature\FriendlyMemberInvitationsTest" classname="Tests.Feature.FriendlyMemberInvitationsTest" assertions="5" time="0.026417"/>
+        <testcase name="test_invitations_belong_to_sender_and_are_not_duplicated" file="C:\laragon\www\sanbong-mini\tests\Feature\FriendlyMemberInvitationsTest.php" line="54" class="Tests\Feature\FriendlyMemberInvitationsTest" classname="Tests.Feature.FriendlyMemberInvitationsTest" assertions="9" time="0.061138"/>
+        <testcase name="test_only_owner_can_manage_received_requests_and_acceptance_shares_contact" file="C:\laragon\www\sanbong-mini\tests\Feature\FriendlyMemberInvitationsTest.php" line="74" class="Tests\Feature\FriendlyMemberInvitationsTest" classname="Tests.Feature.FriendlyMemberInvitationsTest" assertions="12" time="0.077948"/>
+        <testcase name="test_only_sender_can_withdraw_pending_invitation" file="C:\laragon\www\sanbong-mini\tests\Feature\FriendlyMemberInvitationsTest.php" line="95" class="Tests\Feature\FriendlyMemberInvitationsTest" classname="Tests.Feature.FriendlyMemberInvitationsTest" assertions="5" time="0.053592"/>
+        <testcase name="test_guests_must_login_before_sending_invitations" file="C:\laragon\www\sanbong-mini\tests\Feature\FriendlyMemberInvitationsTest.php" line="112" class="Tests\Feature\FriendlyMemberInvitationsTest" classname="Tests.Feature.FriendlyMemberInvitationsTest" assertions="2" time="0.031848"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\MemberBookingsTest" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" tests="6" assertions="24" errors="0" failures="0" skipped="0" time="0.295068">
+        <testcase name="test_guest_must_login_to_manage_bookings" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" line="64" class="Tests\Feature\MemberBookingsTest" classname="Tests.Feature.MemberBookingsTest" assertions="2" time="0.035641"/>
+        <testcase name="test_member_only_sees_their_own_orders" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" line="70" class="Tests\Feature\MemberBookingsTest" classname="Tests.Feature.MemberBookingsTest" assertions="7" time="0.044482"/>
+        <testcase name="test_details_cannot_be_read_by_another_member" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" line="88" class="Tests\Feature\MemberBookingsTest" classname="Tests.Feature.MemberBookingsTest" assertions="5" time="0.042322"/>
+        <testcase name="test_member_can_cancel_unpaid_pending_order" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" line="101" class="Tests\Feature\MemberBookingsTest" classname="Tests.Feature.MemberBookingsTest" assertions="4" time="0.100826"/>
+        <testcase name="test_paid_or_confirmed_order_cannot_be_cancelled_by_member" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" line="114" class="Tests\Feature\MemberBookingsTest" classname="Tests.Feature.MemberBookingsTest" assertions="2" time="0.028564"/>
+        <testcase name="test_status_filter_only_affects_authenticated_member" file="C:\laragon\www\sanbong-mini\tests\Feature\MemberBookingsTest.php" line="123" class="Tests\Feature\MemberBookingsTest" classname="Tests.Feature.MemberBookingsTest" assertions="4" time="0.043233"/>
+      </testsuite>
+      <testsuite name="Tests\Feature\ServiceInventoryTest" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" tests="6" assertions="33" errors="0" failures="0" skipped="0" time="0.163140">
+        <testcase name="test_guests_cannot_access_inventory" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" line="36" class="Tests\Feature\ServiceInventoryTest" classname="Tests.Feature.ServiceInventoryTest" assertions="1" time="0.036053"/>
+        <testcase name="test_customer_cannot_edit_inventory" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" line="41" class="Tests\Feature\ServiceInventoryTest" classname="Tests.Feature.ServiceInventoryTest" assertions="1" time="0.017396"/>
+        <testcase name="test_admin_can_create_service_and_public_can_see_it" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" line="47" class="Tests\Feature\ServiceInventoryTest" classname="Tests.Feature.ServiceInventoryTest" assertions="11" time="0.044625"/>
+        <testcase name="test_stock_receipt_and_issues_are_logged_and_cannot_go_negative" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" line="78" class="Tests\Feature\ServiceInventoryTest" classname="Tests.Feature.ServiceInventoryTest" assertions="14" time="0.025964"/>
+        <testcase name="test_unlimited_stock_can_be_switched_to_tracked_by_stocktake" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" line="100" class="Tests\Feature\ServiceInventoryTest" classname="Tests.Feature.ServiceInventoryTest" assertions="4" time="0.019943"/>
+        <testcase name="test_inactive_service_does_not_appear_in_public_catalog" file="C:\laragon\www\sanbong-mini\tests\Feature\ServiceInventoryTest.php" line="113" class="Tests\Feature\ServiceInventoryTest" classname="Tests.Feature.ServiceInventoryTest" assertions="2" time="0.019161"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

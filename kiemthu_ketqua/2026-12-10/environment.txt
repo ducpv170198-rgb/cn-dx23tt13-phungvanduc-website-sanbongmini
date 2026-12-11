@@ -1,0 +1,18 @@
+Kết quả chạy PHPUnit ngày 10/12/2026
+Hệ điều hành/terminal: Windows, Laragon (đường dẫn trong log: C:\laragon\www\sanbong-mini)
+PHP CLI: 8.4.27
+PHPUnit: 11.5.58
+Kết quả: 28 tests, 138 assertions, 0 errors, 0 failures, 0 skipped
+JUnit XML: phpunit-junit.xml
+Log: phpunit.log
+Cấu hình và phiên bản máy chủ cơ sở dữ liệu không được ghi trong log kết quả.
+
+Kết quả kiemthu.php ngày 10/12/2026
+Nền tảng: Windows/Laragon (đường dẫn dự án trong log: C:\laragon\www\sanbong-mini)
+Chế độ: Laravel HTTP kernel, các PHP process độc lập; không qua Apache hoặc HTTP network transport.
+PHP CLI: 8.4.27
+MySQL: 8.0.30
+Kết quả: 17/17 kịch bản tích hợp đạt (các dòng PASS trong kiemthu.log)
+Cơ sở dữ liệu QA: fieldly_qa_20261210_150344_87d6e52e (được giữ lại để đối chiếu)
+Run ID: 20261210_150344_87d6e52e
+Kết quả có cấu trúc: ketqua.json. SHA-256 của kiemthu.php trong JSON khớp với tệp kiemthu.php trong gói.

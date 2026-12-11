@@ -1,0 +1,19 @@
+TN01: PASS
+TN03: PASS
+TN02: PASS
+TN04: PASS
+TC13: PASS
+F05: PASS
+FLOW-booking-to-settlement: PASS
+TN09-idempotency-conflict: PASS
+TN10-paid-cancel-blocked: PASS
+TN04-refund: PASS
+TN05: PASS
+TN08: PASS
+TN11-roles: PASS
+TN12-recurring-cancel: PASS
+TN13-lifecycle: PASS
+TN06: PASS
+TN07-integrity: PASS
+Ket qua: C:\laragon\www\sanbong-mini/kiemthu_ketqua/20261210_150344_87d6e52e/ketqua.json
+Database QA giu lai de doi chieu: fieldly_qa_20261210_150344_87d6e52e
