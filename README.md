@@ -1,6 +1,6 @@
 # Website đặt sân bóng đá mini
 
-Đồ án thực tập chuyên ngành – Khoa Công nghệ thông tin, Trường Đại học Trà Vinh.
+Đồ án thực tập chuyên ngành – Khoa Kỹ thuật và Công nghệ, Trường Đại học Trà Vinh.
 
 | | |
 |---|---|
